@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  color: white;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* BACKGROUND */
+#bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  transition: 0.5s;
+  background: linear-gradient(135deg, #1e3a8a, #0f172a);
+}
+
+.app {
+  padding: 20px;
+}
+
+/* SEARCH */
+.search-bar {
+  display: flex;
+  gap: 10px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+}
+
+.search-bar button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #3b82f6;
+}
+
+/* LOADING */
+#loading {
+  margin-top: 10px;
+  display: none;
+  color: #aaa;
+}
+
+/* MAIN CARD */
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#temp {
+  font-size: 50px;
+}
+
+#icon {
+  width: 90px;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.box {
+  flex: 1;
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* FORECAST */
+.title {
+  margin-top: 20px;
+}
+
+.forecast {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.forecast div {
+  min-width: 100px;
+  background: rgba(255,255,255,0.08);
+  padding: 10px;
+  border-radius: 15px;
+  text-align: center;
+}
